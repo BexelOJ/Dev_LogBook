@@ -1,5 +1,5 @@
 L – Liskov Substitution Principle (LSP)
-Margin Notes
+
 - Liskov refers to Barbara Liskov, an American computer scientist.
 - Introduced as a principle of object-oriented design.
 - One of the five SOLID principles.
@@ -7,4 +7,4 @@ Margin Notes
 - A derived class must preserve the expected behaviour of its base class.
 - Inheritance should not introduce unexpected behaviour or break existing functionality
 
-.
+
