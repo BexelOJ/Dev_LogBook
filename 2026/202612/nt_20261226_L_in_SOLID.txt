@@ -1,6 +1,6 @@
 L – Liskov Substitution Principle (LSP)
 
-- Liskov refers to Barbara Liskov, an American computer scientist.
+- Liskov refers to Barbara Liskov (07 11 1939 - present), an American computer scientist.
 - Introduced as a principle of object-oriented design.
 - One of the five SOLID principles.
 - Subclasses must be substitutable for their parent classes.
