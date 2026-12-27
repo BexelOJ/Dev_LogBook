@@ -1,0 +1,13 @@
+Interface vs Abstract Class in Java
+1. Core differences
+Feature	Interface	Abstract Class
+Keyword	interface	abstract class
+Methods	Abstract, default, static, private	Abstract and concrete
+Variables	public static final by default	Instance and static variables
+Constructor	Cannot have constructors	Can have constructors
+Object creation	Cannot instantiate directly	Cannot instantiate directly
+Inheritance	A class can implement multiple interfaces	A class can extend only one class
+Access modifiers	Methods are public by default (except private methods)	Supports public, protected, private
+Purpose	Defines a contract	Provides a common base with shared implementation
+
+
