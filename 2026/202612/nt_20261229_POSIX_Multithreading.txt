@@ -1,0 +1,34 @@
+C – POSIX Multithreading
+
+Concepts covered
+
+Multitasking
+
+Multiprocessing
+
+Concurrency vs Parallelism
+
+Process vs Thread
+
+Shared and private thread resources
+
+Thread creation using pthread_create()
+
+Thread synchronization using pthread_join()
+
+Thread function / start routine
+
+Thread return values
+
+Interrupt Service Routine (ISR)
+
+Initialization Routine
+
+Worker Routine
+
+Callback Routine
+
+Cleanup Routine
+
+
+
