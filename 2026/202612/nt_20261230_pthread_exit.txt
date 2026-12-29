@@ -12,3 +12,4 @@ When the main thread calls pthread_exit():
 3. Thread 2 continues executing.
 4. The process remains alive while worker threads are running.
  
+ comming notes
