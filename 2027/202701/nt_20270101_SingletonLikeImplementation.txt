@@ -1,0 +1,65 @@
+#include <iostream>
+using namespace std;
+
+Sensor* getSensor()
+{
+    static unique_ptr<Sensor> ptr = make_unique<Sensor>();
+
+    return ptr.get();
+}
+
+int main()
+{
+    Sensor* p1 = getSensor();
+    Sensor* p2 = getSensor();
+
+    cout << (p1 == p2);  // 1 (true)
+}
+
+
+
+//Singleton implementation in modern C++
+
+
+#include <iostream>
+using namespace std;
+
+class Sensor
+{
+private:
+    Sensor()
+    {
+        cout << "Sensor created\n";
+    }
+
+public:
+    Sensor(const Sensor&) = delete;
+    Sensor& operator=(const Sensor&) = delete;
+
+    static Sensor& getInstance()
+    {
+        static Sensor instance;
+        return instance;
+    }
+
+    void read()
+    {
+        cout << "Reading sensor\n";
+    }
+};
+
+int main()
+{
+    Sensor& s1 = Sensor::getInstance();
+    Sensor& s2 = Sensor::getInstance();
+
+    cout << (&s1 == &s2) << '\n';  // 1
+
+    s1.read();
+}
+
+
+
+
+
+

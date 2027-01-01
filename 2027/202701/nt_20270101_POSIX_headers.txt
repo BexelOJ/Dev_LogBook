@@ -1,0 +1,19 @@
+Important POSIX headers
+
+Header	        Purpose
+
+<pthread.h>	    POSIX threads
+<semaphore.h>	Semaphores
+<unistd.h>	    POSIX system calls and utilities
+<fcntl.h>	    File control operations
+<sys/types.h>	System data types
+<sys/stat.h>	File status and permissions
+<sys/mman.h>	Memory mapping
+<sys/socket.h>	Socket programming
+<netinet/in.h>	Internet address structures
+<signal.h>	    Signal handling
+<sched.h>	    CPU scheduling
+<time.h>	    Time-related operations
+
+
+
